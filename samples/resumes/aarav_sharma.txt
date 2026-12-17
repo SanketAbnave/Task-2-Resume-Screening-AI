@@ -1,0 +1,5 @@
+Aarav Sharma
+aarav@example.com | 98765 43210
+Data Analyst with 2 years of experience.
+Skills: Python, SQL, Power BI, Excel, Statistics, Pandas, Tableau
+Built sales dashboards and automated weekly reports.

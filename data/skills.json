@@ -1,0 +1,9 @@
+{
+  "Programming": {"Python": [], "SQL": [], "R": [], "Java": [], "C++": [], "C#": [], "JavaScript": ["js"], "TypeScript": []},
+  "Data & BI": {"Excel": ["ms excel"], "Power BI": ["powerbi"], "Tableau": [], "Looker": [], "Pandas": [], "NumPy": [], "Statistics": ["statistical analysis"], "Data Visualization": ["data visualisation"], "Data Cleaning": ["data wrangling"], "ETL": []},
+  "ML & AI": {"Machine Learning": ["ml"], "Deep Learning": [], "NLP": ["natural language processing"], "Computer Vision": [], "Scikit-learn": ["sklearn", "scikit learn"], "TensorFlow": [], "PyTorch": [], "LLMs": ["llm", "large language models"]},
+  "Databases": {"MySQL": [], "PostgreSQL": ["postgres"], "MongoDB": [], "SQLite": []},
+  "Web": {"HTML": [], "CSS": [], "React": ["react.js", "reactjs"], "Node.js": ["nodejs"], "Django": [], "Flask": [], "FastAPI": [], "REST API": ["rest apis", "restful api", "restful apis"], "Streamlit": []},
+  "Cloud & DevOps": {"AWS": ["amazon web services"], "Azure": [], "GCP": ["google cloud"], "Docker": [], "Kubernetes": [], "Git": ["github"], "Linux": [], "CI/CD": [], "Spark": ["pyspark"], "Airflow": []},
+  "Professional": {"Communication": [], "Leadership": [], "Problem Solving": ["problem-solving"], "Teamwork": ["collaboration"], "Agile": ["scrum"]}
+}

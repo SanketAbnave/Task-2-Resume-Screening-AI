@@ -1,0 +1,5 @@
+Rohan Mehta
+rohan@example.com | 99887 76655
+ML Engineer with 3 years of experience.
+Skills: Python, PyTorch, Deep Learning, NLP, Docker, AWS
+Deployed text classification models.

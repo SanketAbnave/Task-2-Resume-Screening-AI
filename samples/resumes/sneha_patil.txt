@@ -1,0 +1,5 @@
+Sneha Patil
+sneha@example.com | 90000 11122
+Web developer, 1 year of experience.
+Skills: JavaScript, React, Node.js, MongoDB, HTML, CSS, Git
+Built e-commerce front ends.

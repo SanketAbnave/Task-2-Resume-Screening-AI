@@ -1,0 +1,5 @@
+Junior Data Analyst - Pune
+
+We are looking for a Data Analyst with 1+ years of experience to build dashboards
+and reports for our sales team. You will write SQL queries, clean data in Python,
+and build reports in Power BI. Strong Excel and Statistics fundamentals are expected.
